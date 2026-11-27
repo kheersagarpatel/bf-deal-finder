@@ -1,0 +1,6 @@
+[
+  { "file": "1-deals-desktop.png", "path": "#/", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "2-deal-detail.png", "path": "#/deal/lg-c6-55-oled-2026", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "3-mobile-deals.png", "path": "#/", "viewport": { "width": 390, "height": 844 } },
+  { "file": "4-mobile-detail.png", "path": "#/deal/apple-airpods-pro-3", "viewport": { "width": 390, "height": 844 } }
+]
